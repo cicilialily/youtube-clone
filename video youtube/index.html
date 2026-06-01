@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Clone Homepage</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        ::-webkit-scrollbar { width: 8px; height: 8px; }
+        ::-webkit-scrollbar-track { background: #0f0f0f; }
+        ::-webkit-scrollbar-thumb { background: #3f3f3f; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #4f4f4f; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-[#0f0f0f] text-white font-sans antialiased">
+
+    <nav class="fixed top-0 left-0 right-0 h-14 bg-[#0f0f0f] flex items-center justify-between px-4 z-50">
+        <div class="flex items-center gap-4">
+            <button class="text-xl p-2 hover:bg-[#272727] rounded-full transition cursor-pointer">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="flex items-center gap-1 text-xl font-bold tracking-tighter cursor-pointer">
+                <i class="fa-brands fa-youtube text-red-600 text-2xl"></i>
+                <span>YouTube</span>
+            </div>
+        </div>
+
+        <div class="flex items-center flex-1 max-w-[600px] gap-4 mx-4">
+            <div class="flex w-full items-center bg-[#121212] border border-[#303030] rounded-full overflow-hidden focus-within:border-blue-500 pl-4">
+                <input type="text" placeholder="Search" class="w-full bg-transparent py-2 text-sm focus:outline-none text-white">
+                <button class="bg-[#222222] border-l border-[#303030] px-6 py-2 hover:bg-[#272727] transition">
+                    <i class="fa-solid fa-magnifying-glass text-sm text-gray-300"></i>
+                </button>
+            </div>
+            <button class="bg-[#212121] hover:bg-[#3d3d3d] p-3 rounded-full hidden sm:block">
+                <i class="fa-solid fa-microphone"></i>
+            </button>
+        </div>
+
+        <div class="flex items-center gap-3">
+            <button class="p-2 hover:bg-[#272727] rounded-full hidden sm:block"><i class="fa-solid fa-video"></i></button>
+            <button class="p-2 hover:bg-[#272727] rounded-full hidden sm:block"><i class="fa-solid fa-bell"></i></button>
+            <div class="w-8 h-8 rounded-full bg-blue-600 flex items-center justify-center font-bold text-sm cursor-pointer ml-2">
+                U
+            </div>
+        </div>
+    </nav>
+
+    <div class="flex pt-14 h-screen overflow-hidden">
+
+        <aside class="w-60 bg-[#0f0f0f] hidden md:flex flex-col gap-1 px-2 pt-3 overflow-y-auto h-[calc(100vh-56px)] select-none">
+            <a href="#" class="flex items-center gap-5 px-4 py-2.5 bg-[#272727] rounded-xl text-sm font-medium"><i class="fa-solid fa-house text-lg w-6"></i> Home</a>
+            <a href="#" class="flex items-center gap-5 px-4 py-2.5 hover:bg-[#272727] rounded-xl text-sm"><i class="fa-solid fa-bolt text-lg w-6"></i> Shorts</a>
+            <a href="#" class="flex items-center gap-5 px-4 py-2.5 hover:bg-[#272727] rounded-xl text-sm"><i class="fa-solid fa-clapperboard text-lg w-6"></i> Subscriptions</a>
+            
+            <hr class="border-[#303030] my-3">
+            
+            <div class="px-4 text-sm font-semibold text-gray-400 mb-1">You</div>
+            <a href="#" class="flex items-center gap-5 px-4 py-2 hover:bg-[#272727] rounded-xl text-sm"><i class="fa-regular fa-user text-lg w-6"></i> Your Channel</a>
+            <a href="#" class="flex items-center gap-5 px-4 py-2 hover:bg-[#272727] rounded-xl text-sm"><i class="fa-solid fa-clock-rotate-left text-lg w-6"></i> History</a>
+            <a href="#" class="flex items-center gap-5 px-4 py-2 hover:bg-[#272727] rounded-xl text-sm"><i class="fa-solid fa-list-check text-lg w-6"></i> Playlists</a>
+            <a href="#" class="flex items-center gap-5 px-4 py-2 hover:bg-[#272727] rounded-xl text-sm"><i class="fa-regular fa-clock text-lg w-6"></i> Watch Later</a>
+            <a href="#" class="flex items-center gap-5 px-4 py-2 hover:bg-[#272727] rounded-xl text-sm"><i class="fa-regular fa-thumbs-up text-lg w-6"></i> Liked Videos</a>
+
+            <hr class="border-[#303030] my-3">
+
+            <div class="px-4 text-sm font-semibold text-gray-400 mb-1">Subscriptions</div>
+            <div class="flex items-center gap-5 px-4 py-2 hover:bg-[#272727] rounded-xl text-sm cursor-pointer"><div class="w-6 h-6 rounded-full bg-emerald-600 flex items-center justify-center text-xs font-bold">S</div> Subway Surfers</div>
+            <div class="flex items-center gap-5 px-4 py-2 hover:bg-[#272727] rounded-xl text-sm cursor-pointer"><div class="w-6 h-6 rounded-full bg-amber-600 flex items-center justify-center text-xs font-bold">A</div> All Background videos</div>
+            <div class="flex items-center gap-5 px-4 py-2 hover:bg-[#272727] rounded-xl text-sm cursor-pointer"><div class="w-6 h-6 rounded-full bg-purple-600 flex items-center justify-center text-xs font-bold">G</div> GTA Series Gameplay</div>
+            <div class="flex items-center gap-5 px-4 py-2 hover:bg-[#272727] rounded-xl text-sm cursor-pointer"><div class="w-6 h-6 rounded-full bg-red-600 flex items-center justify-center text-xs font-bold">F</div> FreeCode Camp</div>
+        </aside>
+
+        <main class="flex-1 overflow-y-auto px-6 pt-3 h-[calc(100vh-56px)] bg-[#0f0f0f]">
+            
+            <div class="flex gap-3 overflow-x-auto pb-4 items-center whitespace-nowrap text-sm no-scrollbar">
+                <span class="bg-white text-black px-3 py-1.5 rounded-lg font-medium cursor-pointer">All</span>
+                <span class="bg-[#272727] hover:bg-[#3f3f3f] text-white px-3 py-1.5 rounded-lg transition cursor-pointer">Tech & Gadgets</span>
+                <span class="bg-[#272727] hover:bg-[#3f3f3f] text-white px-3 py-1.5 rounded-lg transition cursor-pointer">Gameplay</span>
+                <span class="bg-[#272727] hover:bg-[#3f3f3f] text-white px-3 py-1.5 rounded-lg transition cursor-pointer">Space Exploration</span>
+                <span class="bg-[#272727] hover:bg-[#3f3f3f] text-white px-3 py-1.5 rounded-lg transition cursor-pointer">Coding Tutorials</span>
+                <span class="bg-[#272727] hover:bg-[#3f3f3f] text-white px-3 py-1.5 rounded-lg transition cursor-pointer">Live Mixes</span>
+                <span class="bg-[#272727] hover:bg-[#3f3f3f] text-white px-3 py-1.5 rounded-lg transition cursor-pointer">Web Development</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-x-4 gap-y-10 pt-2 pb-12">
+                
+                <div class="flex flex-col gap-3 group">
+                    <div class="relative w-full aspect-video rounded-xl overflow-hidden bg-black shadow-lg">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/i0M4ARe9v0Y?si=mXpdAIXL9C5JRE_F&amp;start=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div class="flex gap-3 px-1">
+                        <div class="w-9 h-9 min-w-[36px] rounded-full bg-amber-500 flex items-center justify-center font-bold text-sm">M</div>
+                        <div class="flex flex-col">
+                            <h3 class="text-sm font-semibold leading-tight text-gray-100 line-clamp-2">Subway Surfers Gameplay 2026</h3>
+                            <img src="">
+                            <p class="text-xs text-gray-400 mt-1.5 hover:text-white transition">Subway Surfers</p>
+                            <p class="text-xs text-gray-400">3.4M views &bull; 2 years ago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-3 group">
+                    <div class="relative w-full aspect-video rounded-xl overflow-hidden bg-black shadow-lg">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/bUDYpnBwzDo?si=02Mn4Pc_uw7Qd1wP&amp;start=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div class="flex gap-3 px-1">
+                        <div class="w-9 h-9 min-w-[36px] rounded-full bg-pink-600 flex items-center justify-center font-bold text-sm">L</div>
+                        <div class="flex flex-col">
+                            <h3 class="text-sm font-semibold leading-tight text-gray-100 line-clamp-2">Galaxy Free Background Video, Motion Graphics</h3>
+                            <p class="text-xs text-gray-400 mt-1.5 hover:text-white transition">All Background Videos</p>
+                            <p class="text-xs text-gray-400">340k views &bull; 5 years ago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-3 group">
+                    <div class="relative w-full aspect-video rounded-xl overflow-hidden bg-black shadow-lg">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/HHBsvKnCkwI?si=HkkzZqevuljBYAzh&amp;start=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div class="flex gap-3 px-1">
+                        <div class="w-9 h-9 min-w-[36px] rounded-full bg-blue-800 flex items-center justify-center font-bold text-sm">N</div>
+                        <div class="flex flex-col">
+                            <h3 class="text-sm font-semibold leading-tight text-gray-100 line-clamp-2">City Life Using a Drone</h3>
+                            <p class="text-xs text-gray-400 mt-1.5 hover:text-white transition">Free HD Videos</p>
+                            <p class="text-xs text-gray-400">524k views &bull; 7 years ago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-3 group">
+                    <div class="relative w-full aspect-video rounded-xl overflow-hidden bg-black shadow-lg">
+                        <iframe class="w-full h-full" src="https://www.youtube.com/embed/erEgovG9WBs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    </div>
+                    <div class="flex gap-3 px-1">
+                        <div class="w-9 h-9 min-w-[36px] rounded-full bg-red-600 flex items-center justify-center font-bold text-sm">F</div>
+                        <div class="flex flex-col">
+                            <h3 class="text-sm font-semibold leading-tight text-gray-100 line-clamp-2">Python in 100 Seconds - Everything You Must Know</h3>
+                            <p class="text-xs text-gray-400 mt-1.5 hover:text-white transition">Fireship</p>
+                            <p class="text-xs text-gray-400">850K views &bull; 5 days ago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-3 group">
+                    <div class="relative w-full aspect-video rounded-xl overflow-hidden bg-black shadow-lg">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/u7kdVe8q5zs?si=lGoA-vGTrQOFWMJl&amp;start=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                    <div class="flex gap-3 px-1">
+                        <div class="w-9 h-9 min-w-[36px] rounded-full bg-purple-600 flex items-center justify-center font-bold text-sm">R</div>
+                        <div class="flex flex-col">
+                            <h3 class="text-sm font-semibold leading-tight text-gray-100 line-clamp-2">Minecraft Parkour Gameplay</h3>
+                            <p class="text-xs text-gray-400 mt-1.5 hover:text-white transition">Orbital</p>
+                            <p class="text-xs text-gray-400">3.6M views &bull; 2 years ago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-3 group">
+                    <div class="relative w-full aspect-video rounded-xl overflow-hidden bg-black shadow-lg">
+                        <iframe class="w-full h-full" src="https://www.youtube.com/embed/PkZNo7MFNFg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    </div>
+                    <div class="flex gap-3 px-1">
+                        <div class="w-9 h-9 min-w-[36px] rounded-full bg-emerald-600 flex items-center justify-center font-bold text-sm">D</div>
+                        <div class="flex flex-col">
+                            <h3 class="text-sm font-semibold leading-tight text-gray-100 line-clamp-2">Learn CSS Grid Layout System in 20 Minutes</h3>
+                            <p class="text-xs text-gray-400 mt-1.5 hover:text-white transition">DesignCourse</p>
+                            <p class="text-xs text-gray-400">320K views &bull; 3 weeks ago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-3 group">
+                    <div class="relative w-full aspect-video rounded-xl overflow-hidden bg-black shadow-lg">
+                        <iframe class="w-full h-full" src="https://www.youtube.com/embed/w7ejDZ8SWv8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    </div>
+                    <div class="flex gap-3 px-1">
+                        <div class="w-9 h-9 min-w-[36px] rounded-full bg-teal-600 flex items-center justify-center font-bold text-sm">C</div>
+                        <div class="flex flex-col">
+                            <h3 class="text-sm font-semibold leading-tight text-gray-100 line-clamp-2">4K Ultra HD Cinematic Nature Relaxation Video (10-Min Sample)</h3>
+                            <p class="text-xs text-gray-400 mt-1.5 hover:text-white transition">Cinematic Scenery</p>
+                            <p class="text-xs text-gray-400">12M views &bull; 2 years ago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-3 group">
+                    <div class="relative w-full aspect-video rounded-xl overflow-hidden bg-black shadow-lg">
+                        <iframe class="w-full h-full" src="https://www.youtube.com/embed/aqz-KE-bpKQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    </div>
+                    <div class="flex gap-3 px-1">
+                        <div class="w-9 h-9 min-w-[36px] rounded-full bg-cyan-700 flex items-center justify-center font-bold text-sm">B</div>
+                        <div class="flex flex-col">
+                            <h3 class="text-sm font-semibold leading-tight text-gray-100 line-clamp-2">Big Buck Bunny - Official Open Source 4K Production Release</h3>
+                            <p class="text-xs text-gray-400 mt-1.5 hover:text-white transition">Blender Foundation</p>
+                            <p class="text-xs text-gray-400">4.2M views &bull; 8 years ago</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
